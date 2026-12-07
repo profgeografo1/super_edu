@@ -3,6 +3,9 @@ uvicorn
 sqlalchemy
 pydantic
 pandas
+tabulate
+streamlit
 google-genai
 python-dotenv
+ollama
 requests
