@@ -3,3 +3,6 @@ uvicorn
 sqlalchemy
 pydantic
 pandas
+google-genai
+python-dotenv
+requests
